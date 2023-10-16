@@ -15,3 +15,6 @@ Group member1:123
 |123| 456|
 command
 public key
+git branch
+ssh public key
+use pemanent link of image
