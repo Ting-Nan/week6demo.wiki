@@ -16,5 +16,7 @@ Group member1:123
 command
 public key
 git branch
+project broad
+milestone
 ssh public key
 use pemanent link of image
